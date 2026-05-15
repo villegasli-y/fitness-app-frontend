@@ -73,3 +73,5 @@ export default defineConfig([
   },
 ])
 ```
+
+# fitness-app-frontend
